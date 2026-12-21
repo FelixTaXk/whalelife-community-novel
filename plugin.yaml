@@ -1,0 +1,10 @@
+id: novel
+name: 小说写作
+version: 0.5.1
+description: 按题材、文风、日更章数与每章字数自动连载小说；支持三层大纲、章节状态保护、章末钩子承接，以及上传/链接/按题材从默认免费小说网站与自定义网站采集/完本筛选/整本连续学习/特定章节联网检索的可控主动学习与学习日志。
+apiVersion: "1.0.0"
+depends: [tools, web, llm, models]
+optionalDepends: [surf]
+console:
+  groupChildren: true
+repository: https://github.com/FelixTaXk/whalelife-community-novel
